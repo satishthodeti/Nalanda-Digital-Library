@@ -11,13 +11,7 @@ export async function connectToDatabase() {
   try {
     mongoose.set("strictQuery", true);
 
-    await mongoose.connect(mongoUri, {
-      dbName: env.MONGODB_DB || undefined,
-      autoIndex: true, // builds indexes
-      maxPoolSize: 10, // maintain up to 10 socket connections
-      serverSelectionTimeoutMS: 5000, // throw error after 5s if no server is found
-      socketTimeoutMS: 45000, // close sockets after 45s of inactivity
-    });
+    await mongoose.connect(mongoUri);
 
     console.log("✅ MongoDB connected successfully");
   } catch (error) {
