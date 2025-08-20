@@ -107,3 +107,9 @@ A scalable backend service for managing library operations, built with **Node.js
 * `deleteBook` – Delete a book (**admin**)
 * `borrowBook` – Borrow a book
 * `returnBook` – Return a borrowed book
+
+### GraphQL
+![alt text](./images/image.png)
+### Swagger UI
+![alt text](./images/image-1.png)
+![alt text](./images/image-2.png)
